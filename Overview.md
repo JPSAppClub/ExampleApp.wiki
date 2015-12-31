@@ -2,16 +2,16 @@ The demo app project has a bunch of files in it, but we only really care about f
 ## `CalculateActivity.java`
     package com.jpsappclub.exampleapp;
 
-import ...
+    import ...
 
-public class CalculateActivity extends AppCompatActivity {
-    // Variables here have been omitted.
+    public class CalculateActivity extends AppCompatActivity {
+        // Variables here have been omitted.
 
-    @Override
-    protected void onCreate(Bundle savedInstanceState) {
-        super.onCreate(savedInstanceState);
-        setContentView(R.layout.activity_calculate);
+        @Override
+        protected void onCreate(Bundle savedInstanceState) {
+            super.onCreate(savedInstanceState);
+            setContentView(R.layout.activity_calculate);
 
-        // Code here has been omitted.
-    }
+            // Code here has been omitted.
+        }
 }
