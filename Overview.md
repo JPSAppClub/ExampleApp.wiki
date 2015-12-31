@@ -23,5 +23,37 @@ You'll notice that in `CalculateActivity.java`, there is a line that reads: `set
 What this line is doing is hooking up `CalculateActivity`, a controller, to `activity_calculate`, which is a view (the sole view of this app). The code of this file (not shown) defines user interface elements like text, images, and buttons, which are displayed to the user. And when it's hooked up to a controller, that controller can control what the view displays (as the name suggests).
 
 ### Color
+    package com.jpsappclub.exampleapp;
+
+    public class Color {
+        public static Color redColor = new Color(255, 0, 0);
+        public static Color greenColor = new Color(0, 255, 0);
+        public static Color blueColor = new Color(0, 0, 255);
+        public static Color yellowColor = new Color(255, 255, 0);
+        public static Color cyanColor = new Color(0, 255, 255);
+        public static Color pinkColor = new Color(255, 0, 255);
+
+        private int red = 0;
+        private int green = 0;
+        private int blue = 0;
+
+        public Color(int red, int green, int blue) {
+            this.red = red;
+            this.green = green;
+            this.blue = blue;
+        }
+
+        public int getRed() {
+            return red;
+        }
+
+        public int getGreen() {
+            return green;
+        }
+
+        public int getBlue() {
+            return blue;
+        }
+    }
 
 ### ColorCalculator
