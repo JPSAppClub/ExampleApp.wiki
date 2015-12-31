@@ -2,7 +2,7 @@ Welcome to the wiki for the JPS App Club color "calculator" demo app!
 Consider this to be a reference material--a textbook on Android app development basics, if you would.
 Each page of this wiki will take a look at one section of the code of the app, explain it line-by-line, and discuss the concepts embodied by them. Feel free to suggest improvements!
 # Overview: The MVC Model
-The demo app project has a bunch of files in it, but we only really care about four of them. These are the `CalculateActivity.java`, `Color.java`, `ColorCalculator.java`, and `activity_calculate.xml` files. (The first three can be found at `ExampleApp/src/main/java/com/jpsappclub/exampleapp/`, while the last one can be found at `ExampleApp/app/src/main/res/layout/`.) These four files embody the Model-View-Controller model. How so? Let's take a look at a stripped-down version of them.
+The demo app project has a bunch of files in it, but we only really care about four of them. These are the **CalculateActivity.java**, **Color.java**, **ColorCalculator.java**, and **activity_calculate.xml** files. (The first three can be found at **ExampleApp/src/main/java/com/jpsappclub/exampleapp/**, while the last one can be found at **ExampleApp/app/src/main/res/layout/**.) These four files embody the Model-View-Controller model. How so? Let's take a look at a stripped-down version of them.
 ### CalculateActivity
     package com.jpsappclub.exampleapp;
 
@@ -31,7 +31,7 @@ This is the sole controller of this app, and it controls a view (the view, rathe
 ### activity_calculate
 ![XML code not shown](http://i.imgur.com/vNsEo6n.png?1)
 
-You'll notice that in `CalculateActivity.java`, there is a line that reads: `setContentView(R.id.activity_calculate);`
+You'll notice that in **CalculateActivity.java**, there is a line that reads: `setContentView(R.id.activity_calculate);`
 What this line is doing is hooking up `CalculateActivity`, a controller, to `activity_calculate`, which is the view of this app. The code of this file (not shown) defines user interface elements like text, images, and buttons, which are displayed to the user. And when it's hooked up to a controller, that controller can control what the view displays, as the name suggests.
 
 ### Color
@@ -94,5 +94,5 @@ This is a pretty simple, standard Java class. It represents a color (again, as t
         }
     }
 
-This is the true heart and soul of the app. Here is where colors are "added" together. You'll notice that the function `addColors` does a fair amount of calculations and such. It doesn't seem too harmful if you'd just put this function in `CalculateActivity.java`, and it probably wouldn't be. But with much bigger projects with more files and maybe 10, 20, even 50 complicated functions, things can get messy real fast.
+This is the true heart and soul of the app. Here is where colors are "added" together. You'll notice that the function `addColors` does a fair amount of calculations and such. It doesn't seem too harmful if you'd just put the definition of this function in **CalculateActivity.java**, and it probably wouldn't be. But with much bigger projects with more files and maybe 10, 20, even 50 complicated functions, things can get messy real fast.
 <p>Overall, it's a bit difficult to clearly explain why you should use the MVC. There's really only one simple reason: for organization (or as some might put it, elegance). This is more of something you learn, and come to appreciate, through struggle (i.e. trying to create apps without using the MVC model, and possibly succeeding, but also running into a lot of frustration and pain and tears, and then finally starting to use the model and realizing what you've been missing in your life--speaking from experience). It's the sort of thing you wish people told you about earlier, so to save your future self a lot of pain, use the MVC model from the very moment you begin creating apps.</p>
