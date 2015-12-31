@@ -59,6 +59,28 @@ What this line is doing is hooking up `CalculateActivity`, a controller, to `act
 This is a pretty simple, standard Java class. It represents a color (again, as the name implies--sensible naming skills are very useful in programming), and is used by `ColorCalculator` to do the main function of this app: "add" colors. Between these two files is where the real logic of the app gets done--that is, the Model of the MVC model.
 
 ### ColorCalculator
+    package com.jpsappclub.exampleapp;
+
+    import java.util.ArrayList;
+
+    public class ColorCalculator {
+        public static Color addColors(ArrayList<Color> colors) {
+            int redValue = 0;
+            int greenValue = 0;
+            int blueValue = 0;
+            for (int c = 0; c < colors.size(); c++) {
+                final Color color = colors.get(c);
+                redValue += color.getRed();
+                greenValue += color.getGreen();
+                blueValue += color.getBlue();
+            }
+
+            redValue /= colors.size();
+            greenValue /= colors.size();
+            blueValue /= colors.size();
+            return new Color(redValue, greenValue, blueValue);
+        }
+    }
 
 This is the true heart and soul of the app. Here is where colors are "added" together. You'll notice that the function `addColors` does a fair amount of calculations and such. It doesn't seem too harmful if you'd just put this function in `CalculateActivity.java`, and it probably wouldn't be. But with much bigger projects with more files and maybe 10, 20, even 50 complicated functions, things can get messy real fast.
 <p>Overall, it's a bit difficult to clearly explain why you should use the MVC. There's really only one simple reason: for organization (or as some might put it, elegance). This is more of something you learn, and come to appreciate, through struggle (i.e. trying to create apps without using the MVC model, and possibly succeeding, but also running into a lot of frustration and pain and tears, and then finally starting to use the model and realizing what you've been missing in your life--speaking from experience). It's the sort of thing you wish people told you about earlier, so to save your future self a lot of pain, use the MVC model from the very moment you begin creating apps.</p>
