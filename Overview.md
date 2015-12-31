@@ -17,7 +17,7 @@ The demo app project has a bunch of files in it, but we only really care about f
     }
 
 ### activity_calculate
-![XML code not shown](https://drive.google.com/file/d/0B9o03x-eEnd1WDEySm9MZF91MGM/view?usp=sharing)
+![XML code not shown](http://i.imgur.com/vNsEo6n.png?1)
 
 You'll notice that in `CalculateActivity.java`, there is a line that reads: `setContentView(R.id.activity_calculate);`
 What this line is doing is hooking up `CalculateActivity`, a controller, to `activity_calculate`, which is a view (the sole view of this app). The code of this file (not shown) defines user interface elements like text, images, and buttons, which are displayed to the user. And when it's hooked up to a controller, that controller can control what the view displays (as the name suggests).
