@@ -14,4 +14,4 @@ The demo app project has a bunch of files in it, but we only really care about f
 
             // Code here has been omitted.
         }
-}
+    }
