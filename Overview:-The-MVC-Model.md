@@ -14,13 +14,13 @@ The demo app project has a bunch of files in it, but we only really care about f
 
             // Code here has been omitted.
         }
-    }`
+    }
 
 ### activity_calculate
 ![XML code not shown](http://i.imgur.com/vNsEo6n.png?1)
 
 You'll notice that in `CalculateActivity.java`, there is a line that reads: `setContentView(R.id.activity_calculate);`
-What this line is doing is hooking up `CalculateActivity`, a controller, to `activity_calculate`, which is a view (the sole view of this app). The code of this file (not shown) defines user interface elements like text, images, and buttons, which are displayed to the user. And when it's hooked up to a controller, that controller can control what the view displays (as the name suggests).
+What this line is doing is hooking up `CalculateActivity`, a controller, to `activity_calculate`, which is a view (the sole view of this app). The code of this file (not shown) defines user interface elements like text, images, and buttons, which are displayed to the user. And when it's hooked up to a controller, that controller can control what the view displays, as the name suggests. (See the *CalculateActivity* page for further detail.)
 
 ### Color
     package com.jpsappclub.exampleapp;
@@ -54,8 +54,11 @@ What this line is doing is hooking up `CalculateActivity`, a controller, to `act
         public int getBlue() {
             return blue;
         }
-    }`
+    }
 
-This is a pretty simple, standard Java class, and it's one part of the Model of this app. It represents a color (again, as the name implies--sensible naming skills are very useful in programming), and is used by `ColorCalculator` to do the main function of this app: "add" colors.
+This is a pretty simple, standard Java class. It represents a color (again, as the name implies--sensible naming skills are very useful in programming), and is used by `ColorCalculator` to do the main function of this app: "add" colors. Between these two files is where the real logic of the app gets done--that is, the Model of the MVC model.
 
 ### ColorCalculator
+
+This is the true heart and soul of the app. Here is where colors are "added" together. You'll notice that the function `addColors` does a fair amount of calculations and such. It doesn't seem too harmful if you'd just put this function in `CalculateActivity.java`, and it probably wouldn't be. But with much bigger projects with more files and maybe 10, 20, even 50 complicated functions, things can get messy real fast.
+Overall, it's a bit difficult to clearly explain why you should use the MVC. There's really only one simple reason: for organization (or as some might put it, elegance). This is more of something you learn, and come to appreciate, through struggle (i.e. trying to create apps without using the MVC model, and possibly succeeding, but also running into a lot of frustration and pain and tears, and then finally starting to use the model and realizing what you've been missing in your life--speaking from experience). It's the sort of thing you wish people told you about earlier, so to save your future self a lot of pain, use the MVC model from the very moment you begin creating apps.
