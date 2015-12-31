@@ -14,7 +14,7 @@ The demo app project has a bunch of files in it, but we only really care about f
 
             // Code here has been omitted.
         }
-    }`/
+    }`
 
 ### activity_calculate
 ![XML code not shown](http://i.imgur.com/vNsEo6n.png?1)
@@ -54,7 +54,7 @@ What this line is doing is hooking up `CalculateActivity`, a controller, to `act
         public int getBlue() {
             return blue;
         }
-    }`/
+    }`
 
 This is a pretty simple, standard Java class, and it's one part of the Model of this app. It represents a color (again, as the name implies--sensible naming skills are very useful in programming), and is used by `ColorCalculator` to do the main function of this app: "add" colors.
 
