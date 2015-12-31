@@ -17,14 +17,22 @@ The demo app project has a bunch of files in it, but we only really care about f
             setContentView(R.layout.activity_calculate);
 
             // Code here has been omitted.
+
+            // The following code has been simplified. This is not valid Java code.
+            button.onClick {
+                final Color result = ColorCalculator.addColors(selectedColors);
+                resultView.setBackgroundColor(result);
+            }
         }
     }
+
+This is the sole controller of this app, and it controls a view (the view, rather, as this app only has one). You can also see that it uses a `Color` object, and calls a method of the `ColorCalculator` class. These two files make up the Model of the Model-View-Controller model, see those sections for further detail. For an explanation of the full code of `CalculateActivity`, and how it controls the view and responds to user interaction/input, see the *CalculateActivity* page.
 
 ### activity_calculate
 ![XML code not shown](http://i.imgur.com/vNsEo6n.png?1)
 
 You'll notice that in `CalculateActivity.java`, there is a line that reads: `setContentView(R.id.activity_calculate);`
-What this line is doing is hooking up `CalculateActivity`, a controller, to `activity_calculate`, which is a view (the sole view of this app). The code of this file (not shown) defines user interface elements like text, images, and buttons, which are displayed to the user. And when it's hooked up to a controller, that controller can control what the view displays, as the name suggests. (See the *CalculateActivity* page for further detail.)
+What this line is doing is hooking up `CalculateActivity`, a controller, to `activity_calculate`, which is the view of this app. The code of this file (not shown) defines user interface elements like text, images, and buttons, which are displayed to the user. And when it's hooked up to a controller, that controller can control what the view displays, as the name suggests.
 
 ### Color
     package com.jpsappclub.exampleapp;
