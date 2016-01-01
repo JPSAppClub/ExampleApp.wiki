@@ -2,7 +2,7 @@ Welcome to the wiki for the JPS App Club "color calculator" demo app, which you 
 
 Consider this to be a reference material--a textbook on Android app development basics, if you would.
 There are four pages in this wiki, covering the fundamentals of app development: 
-- *Home*: the Model-View-Controller (MVC) design pattern and n overview of the app
+- *Home*: the Model-View-Controller (MVC) design pattern and overview of the app
 - *Creating the User Interface*: looking at **activity_calculate.xml**
 - *Controlling the View and Handling User Input:* looks at **CalculateActivity.java**
 - Extra: discussing the advantages of the MVC more in-depth
@@ -10,11 +10,11 @@ There are four pages in this wiki, covering the fundamentals of app development:
 Start below; if you have any questions, comments, or suggestions, feel free to contact us at jpsappclub@gmail.com!
 # Introduction to the MVC Pattern
 The traditional, tried and tested design pattern used in app development is the Model-View-Controller pattern. It's a certain way to construct your app, and it's pretty popular because it's an elegant and organized structure that helps makes your code more reusable. It consists of three parts: 
-- the Model: the "core" of the app, where heavy-lifting logic takes place
+- the Model: the "core" of the app, where most logic/computing takes place
 - the View: what the user sees, a visual representation of the Model
 - the Controller: the glue between the two. 
 
-The MVC pattern says that the Model and View can't interact with each other, so the Controller acts as a go-between. Because of this, the Controller can change what the View displays, by changing the state of the Model. The Controller is also responsible for processing the user interaction with the View, and passing that input onto the Model, if necessary.
+The MVC pattern says that the Model and View can't interact with each other, so the Controller acts as a go-between. Because of this, the Controller can change what the View displays, by changing the state of the Model. The Controller is also responsible for handling (responding to) the user input (when the user interactions with the View), and passing that input onto the Model, if necessary.
 
 Android is not an exact implementation of the MVC pattern--nothing is, really. There are slight differences, but that's a complicated topic for a later time. Nevertheless, Android does exhibit the basic concept of the MVC pattern. This app demonstrates a simple implementation of it.
 
@@ -128,6 +128,14 @@ public class ColorCalculator {
 This is the true heart and soul of the app. Here is where colors are "added" together. You'll notice that the function `addColors` does a fair amount of calculations and such. It doesn't seem too harmful if you'd just put the definition of this function in **CalculateActivity.java**, and it probably wouldn't be. But with much bigger projects with more files and maybe 10, 20, even 50 complicated functions, things can get messy real fast.
 
 ###Recap
-- the MVC design pattern consists of the Model, 
+<ul>
+  <li>The MVC design pattern is a certain way of constructing an app
+    <ul>
+      <li>Model: the "core" of the app where the main logic/computing is</li>
+      <li>View: what the user sees</li>
+      <li>Controller: the go-between for the Model and the View, can change both the Model and the View, and responds to the user interacting with the View</li>
+    </ul>
+  </li>
+</ul>
 
 Overall, it's a bit difficult to clearly explain the MVC, and why you should use the MVC. It makes your project more organized and elegant, as well as more flexible, reusable, and portable. But this is more of something you learn, and come to appreciate, through struggle (i.e. trying to create apps without using the MVC pattern, and possibly succeeding, but also running into a lot of frustration and pain and tears, and then finally starting to use the pattern and realizing what you've been missing in your life--speaking from experience). It's the sort of thing you wish people told you about earlier, so to save your future self a lot of pain, use the MVC pattern from the very moment you begin creating apps.
