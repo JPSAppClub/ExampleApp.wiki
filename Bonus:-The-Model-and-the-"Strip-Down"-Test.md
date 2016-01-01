@@ -1,0 +1,58 @@
+An easy test to see if your app uses the MVC pattern is the "strip-down" test: how easily can strip your code down into the logic behind the fundamental functionality of your app? This test also measures how reusable and portable (being able to "port"--convert--to another platform, e.g. Android to iOS) your code is. The MVC pattern keeps the critical, app-specific logic in the model, and all platform-dependent code, like how to display data, is in the view and controller. As such, if you strip down an MVC patterned app to the model, it's all just a matter of changing the syntax of the model to the language of a new platform, and rebuilding the view and controller for the new platform. For example, take these two files:
+
+##Foo.java
+```java
+public class Foo {
+    public static String foo() {
+        return "Foo";
+    }
+}
+```
+
+##BarActivity.java
+```java
+public class BarActivity extends AppCompatActivity {
+    @Override
+    protected void onCreate(Bundle savedInstanceState) {
+        super.onCreate(savedInstanceState);
+        setContentView(R.layout.activity_bar); // activity_bar.xml is not shown
+
+        findViewById(R.id.button).setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                ((TextView) findViewById(R.id.textView)).setText(Foo.foo());
+            }
+        });
+    }
+}
+```
+
+These two files make up a simple app with a text view and a button that, when clicked, changes the text of the text view to "Foo". Here, `Foo` would be the model, `BarActivity` would be the controller, and `activity_bar` (not shown) would be the view. Now, if you wanted to port this to iOS, here would be the result:
+
+##Foo.swift
+```swift
+public class Foo {
+    public static func foo() -> String {
+        return "Foo"
+    }
+}
+```
+
+##BarViewController.swift
+```swift
+class BarViewController: UIViewController {
+    // Not shown: Main.storyboard
+
+    @IBOutlet var label: UILabel!    
+  
+    @IBAction func onClick(sender: AnyObject) {
+        label.text = Foo.foo()
+    }
+
+    override func viewDidLoad() {
+        super.viewDidLoad()
+    }
+}
+```
+
+`BarViewController` and `BarActivity` are pretty different, aren't they? This is because the iOS platform does views differently from Android, which is too be expected. But `Foo` doesn't look very different, because it's just a quick syntax change. Because the main logic of the app is in the model, largely independent of the platform, it's easy to port and reuse. To strip this app down, all you'd need to do is remove all the files except *Foo.java*/*Foo.swift*, so it passes the strip-down test. Now, imagine if `Foo` did something much more complicated than just returning a string, something with hundreds of lines of code. If that'd been scattered all across the app, that would've been a pain porting it to another platform, but because it's all in one place (the model), it's just a matter of changing the syntax.
