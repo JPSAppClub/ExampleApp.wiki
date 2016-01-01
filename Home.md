@@ -4,7 +4,7 @@ Consider this to be a reference material--a textbook on Android app development 
 There are three pages in this wiki, covering the fundamentals of app development: the Home page which covers the Model-View-Controller model and contains an overview of the app; *Creating the User Interface*, which looks at the **activity_calculate.xml** file; and *Controlling the View and Handling User Input*, which looks at the **CalculateActivity.java** file. 
 
 Start; if you have any questions, comments, or suggestions, feel free to contact us at jpsappclub@gmail.com!
-# The MVC Model, in a Nutshell
+# Introduction to the MVC Model
 The traditional, tried and tested model used in app development is the Model-View-Controller model. Simply put, it consists of three parts: the Model, which represents data or an activity; the View, which is what the user sees and provides a visual representation of the Model; and the Controller, which is the glue between the two. 
 
 The MVC model dictates that the Model and View can only directly interact with the Controller and never each other, as the Controller functions as a go-between. Because of this, the Controller can change what the View displays, by changing the state of the Model. The Controller is also responsible for processing the user interaction with the View, and passing that input onto the Model, if necessary.
