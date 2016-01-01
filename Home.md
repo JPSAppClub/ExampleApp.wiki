@@ -26,13 +26,13 @@ The demo app project has a bunch of files in it, but we only really care about f
         }
     }
 
-This is the sole controller of this app (called an `Activity` in Android, but note that the structure of Android is not quite an exact implementation of the MVC model--however, this is a complicated topic for a later time), and it controls a view (the view, rather, as this app only has one). You can also see that it uses a `Color` object, and calls a method of the `ColorCalculator` class. These two files make up the Model of the Model-View-Controller model, see those sections for further detail. For an explanation of the full code of `CalculateActivity`, and how it controls the view and responds to user interaction/input, see the *Controlling the View and Handling User Input* page.
+This is the sole controller of this app (called an `Activity` in Android, but note that the structure of Android is not quite an exact implementation of the MVC model--however, this is a complicated topic for a later time), and it controls a view (the view, rather, as this app only has one). You can also see that it uses a `Color` object, and calls a method of the `ColorCalculator` class. These two files make up the Model of the Model-View-Controller model, see those sections for more detail. For an explanation of the full code of `CalculateActivity`, and how it controls the view and responds to user interaction/input, see the *Controlling the View and Handling User Input* page.
 
 ### activity_calculate
-![XML code not shown](http://i.imgur.com/vNsEo6n.png?1)
+![XML code not shown](http://i.imgur.com/5OEgKww.png?1)
 
 You'll notice that in **CalculateActivity.java**, there is a line that reads: `setContentView(R.id.activity_calculate);`
-What this line is doing is hooking up `CalculateActivity`, a controller, to `activity_calculate`, which is the view of this app. The code of this file (not shown) defines user interface elements like text, images, and buttons, which are displayed to the user. And when it's hooked up to a controller, that controller can control what the view displays, as the name suggests.
+What this line is doing is hooking up `CalculateActivity`, a controller, to `activity_calculate`, which is the view of this app. The code of this file (not shown) defines user interface elements like text, images, and buttons, which are displayed to the user. And when it's hooked up to a controller, that controller can control what the view displays, as the name suggests. The view itself is created by XML code, but since XML is so simple and formulaic, Android Studio includes a drag-and-drop interface that automatically generates XML code for you. You can still edit the XML code yourself, and hard-code it, if you want. (See the *Creating a User Interface* page for more detail.)
 
 ### Color
     package com.jpsappclub.exampleapp;
