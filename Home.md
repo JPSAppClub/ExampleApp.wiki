@@ -32,7 +32,7 @@ This is the sole controller of this app (called an `Activity` in Android, but no
 ![XML code not shown](http://i.imgur.com/5OEgKww.png?1)
 
 You'll notice that in **CalculateActivity.java**, there is a line that reads: `setContentView(R.id.activity_calculate);`
-What this line is doing is hooking up `CalculateActivity`, a controller, to `activity_calculate`, which is the view of this app. The code of this file (not shown) defines user interface elements like text, images, and buttons, which are displayed to the user. And when it's hooked up to a controller, that controller can control what the view displays, as the name suggests. The view itself is created by XML code, but since XML is so simple and formulaic, Android Studio includes a drag-and-drop interface that automatically generates XML code for you. You can still edit the XML code yourself, and hard-code it, if you want. (See the *Creating a User Interface* page for more detail.)
+What this line is doing is hooking up `CalculateActivity`, a controller, to `activity_calculate`, which is the view of this app. The code of this file (not shown) defines user interface elements like text, images, and buttons, which are displayed to the user. And when it's hooked up to a controller, that controller can control what the view displays, as the name suggests. The view itself is created by XML code, but since XML is so simple and formulaic, Android Studio includes a drag-and-drop interface that automatically generates XML code for you. You can still edit the XML code yourself, and hard-code it, if you want. (See the *Creating the User Interface* page for more detail.)
 
 ### Color
     package com.jpsappclub.exampleapp;
