@@ -1,4 +1,4 @@
-Welcome to the wiki for the JPS App Club "color calculator" demo app, which you can see in action [here](https://www.youtube.com/embed/uGAr68fsDmw)!
+Welcome to the wiki for the JPS App Club "color calculator" demo app, which you can see in action [here](https://www.youtube.com/watch?v=uGAr68fsDmw)!
 
 Consider this to be a reference material--a textbook on Android app development basics, if you would.
 There are four pages in this wiki, covering the fundamentals of app development: 
@@ -126,5 +126,8 @@ public class ColorCalculator {
 }
 ```
 This is the true heart and soul of the app. Here is where colors are "added" together. You'll notice that the function `addColors` does a fair amount of calculations and such. It doesn't seem too harmful if you'd just put the definition of this function in **CalculateActivity.java**, and it probably wouldn't be. But with much bigger projects with more files and maybe 10, 20, even 50 complicated functions, things can get messy real fast.
+
+###Recap
+- the MVC design pattern consists of the Model, 
 
 Overall, it's a bit difficult to clearly explain the MVC, and why you should use the MVC. It makes your project more organized and elegant, as well as more flexible, reusable, and portable. But this is more of something you learn, and come to appreciate, through struggle (i.e. trying to create apps without using the MVC pattern, and possibly succeeding, but also running into a lot of frustration and pain and tears, and then finally starting to use the pattern and realizing what you've been missing in your life--speaking from experience). It's the sort of thing you wish people told you about earlier, so to save your future self a lot of pain, use the MVC pattern from the very moment you begin creating apps.
