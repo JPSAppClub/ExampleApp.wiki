@@ -9,7 +9,7 @@ There are four pages in this wiki, covering the fundamentals of app development:
 
 Start below; if you have any questions, comments, or suggestions, feel free to contact us at jpsappclub@gmail.com!
 # Introduction to the MVC Pattern
-The traditional, tried and tested design pattern used in app development is the Model-View-Controller pattern. Simply put, it consists of three parts: the Model, which is where heavy-lifting logic takes place and can be considered the "core" of the app; the View, which is what the user sees and provides a visual representation of the Model; and the Controller, which is the glue between the two. 
+The traditional, tried and tested design pattern used in app development is the Model-View-Controller pattern. It's a certain way to construct your app, and it's pretty popular because it's an elegant and organized structure that helps makes your code more reusable. It consists of three parts: the Model, which is where heavy-lifting logic takes place and can be considered the "core" of the app; the View, which is what the user sees and provides a visual representation of the Model; and the Controller, which is the glue between the two. 
 
 The MVC pattern says that the Model and View can't interact with each other, so the Controller acts as a go-between. Because of this, the Controller can change what the View displays, by changing the state of the Model. The Controller is also responsible for processing the user interaction with the View, and passing that input onto the Model, if necessary.
 
@@ -42,7 +42,7 @@ public class CalculateActivity extends AppCompatActivity {
     }
 }
 ```
-This is an Android `Activity`, which is an approximate equivalent to the Controller of the MVC pattern. It's actually the sole controller of his app, and it controls a view (the view, rather, as this app only has one). You can also see that it uses a `Color` object, and calls a method of the `ColorCalculator` class. These two files make up the Model of the Model-View-Controller pattern (see those sections for more detail). 
+This is an Android `Activity`, which is an approximate equivalent to the Controller of the MVC pattern. It's actually the sole controller of this app, and it controls a view (the view, rather, as this app only has one). You can also see that it uses a `Color` object, and calls a method of the `ColorCalculator` class. These two files make up the Model of the Model-View-Controller pattern (see those sections for more detail). 
 
 When you add colors, you need to show the user the result--that is, display it on the view. The color addition logic happens in the Model, and the result must be displayed in the View, so the Controller must pass the information between them. It does so after it calls `addColors` by setting the background color of the result view to the resulting color.
 
