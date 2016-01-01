@@ -4,14 +4,14 @@ Consider this to be a reference material--a textbook on Android app development 
 There are four pages in this wiki, covering the fundamentals of app development: 
 - *Home*: the Model-View-Controller (MVC) design pattern and n overview of the app
 - *Creating the User Interface*: looking at **activity_calculate.xml**
-- *Controlling the View and Handling User Input": looks at **CalculateActivity.java**
+- *Controlling the View and Handling User Input:* looks at **CalculateActivity.java**
 - Extra: discussing the advantages of the MVC more in-depth
 
 Start below; if you have any questions, comments, or suggestions, feel free to contact us at jpsappclub@gmail.com!
 # Introduction to the MVC Pattern
 The traditional, tried and tested design pattern used in app development is the Model-View-Controller pattern. Simply put, it consists of three parts: the Model, which is where heavy-lifting logic takes place and can be considered the "core" of the app; the View, which is what the user sees and provides a visual representation of the Model; and the Controller, which is the glue between the two. 
 
-The MVC pattern says that the Model and View can only interact with the Controller, and not with each other, so the Controller acts as a go-between. Because of this, the Controller can change what the View displays, by changing the state of the Model. The Controller is also responsible for processing the user interaction with the View, and passing that input onto the Model, if necessary.
+The MVC pattern says that the Model and View can't interact with each other, so the Controller acts as a go-between. Because of this, the Controller can change what the View displays, by changing the state of the Model. The Controller is also responsible for processing the user interaction with the View, and passing that input onto the Model, if necessary.
 
 Android is not an exact implementation of the MVC pattern--nothing is, really. There are slight differences, but that's a complicated topic for a later time. Nevertheless, Android does exhibit the basic concept of the MVC pattern. This app demonstrates a simple implementation of it.
 
