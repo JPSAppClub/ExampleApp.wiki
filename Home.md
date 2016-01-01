@@ -1,9 +1,9 @@
 Welcome to the wiki for the JPS App Club "color calculator" demo app, which you can see in action [here](https://www.youtube.com/embed/uGAr68fsDmw)!
 
 Consider this to be a reference material--a textbook on Android app development basics, if you would.
-There are three pages in this wiki, covering the fundamentals of app development: the Home page which covers the Model-View-Controller design pattern and contains an overview of the app; *Creating the User Interface*, which looks at the **activity_calculate.xml** file; and *Controlling the View and Handling User Input*, which looks at the **CalculateActivity.java** file. 
+There are three pages in this wiki, covering the fundamentals of app development: the Home page which covers the Model-View-Controller design pattern and contains an overview of the app; *Creating the User Interface*, which looks at the **activity_calculate.xml** file; and *Controlling the View and Handling User Input*, which looks at the **CalculateActivity.java** file. There's also an extra page that discusses the advantages of the MVC more in-depth, which you can check out if you're still not quite clear on the MVC.
 
-Start; if you have any questions, comments, or suggestions, feel free to contact us at jpsappclub@gmail.com!
+Start below; if you have any questions, comments, or suggestions, feel free to contact us at jpsappclub@gmail.com!
 # Introduction to the MVC Pattern
 The traditional, tried and tested design pattern used in app development is the Model-View-Controller pattern. Simply put, it consists of three parts: the Model, which represents data or an activity; the View, which is what the user sees and provides a visual representation of the Model; and the Controller, which is the glue between the two. 
 
