@@ -127,7 +127,7 @@ public class ColorCalculator {
 ```
 This is the true heart and soul of the app. Here is where colors are "added" together. You'll notice that the function `addColors` does a fair amount of calculations and such. It doesn't seem too harmful if you'd just put the definition of this function in **CalculateActivity.java**, and it probably wouldn't be. But with much bigger projects with more files and maybe 10, 20, even 50 complicated functions, things can get messy real fast.
 
-###Recap
+#Recap
 <ul>
   <li>The MVC design pattern is a certain way of constructing an app
     <ul>
