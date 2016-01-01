@@ -26,7 +26,7 @@ The demo app project has a bunch of files in it, but we only really care about f
         }
     }
 
-This is the sole controller of this app, and it controls a view (the view, rather, as this app only has one). You can also see that it uses a `Color` object, and calls a method of the `ColorCalculator` class. These two files make up the Model of the Model-View-Controller model, see those sections for further detail. For an explanation of the full code of `CalculateActivity`, and how it controls the view and responds to user interaction/input, see the *CalculateActivity* page.
+This is the sole controller of this app, and it controls a view (the view, rather, as this app only has one). You can also see that it uses a `Color` object, and calls a method of the `ColorCalculator` class. These two files make up the Model of the Model-View-Controller model, see those sections for further detail. For an explanation of the full code of `CalculateActivity`, and how it controls the view and responds to user interaction/input, see the *Controlling the View and Handling User Input* page.
 
 ### activity_calculate
 ![XML code not shown](http://i.imgur.com/vNsEo6n.png?1)
