@@ -1,4 +1,8 @@
-An easy test to see if your app uses the MVC pattern is the "strip-down" test: how easily can you strip your code down into the logic behind the fundamental functionality of your app? This test also measures how reusable and portable (being able to convert your project another platform, e.g. Android to iOS) your code is. The MVC pattern keeps the critical, app-specific logic in the model, and all platform-specific code, like how to display data, is in the view and controller. As such, if you strip down an MVC patterned app to the model, it's all just a matter of changing the syntax of the model to the language of a new platform, and rebuilding the view and controller for the new platform. For example, take these two files:
+A major reason why the MVC model is so popular is because it makes your code easily reusable and portable (being able to convert your project to another platform, e.g. Android to iOS). By keeping the core of your app--the app-specific logic, like the color addition--in the model, which is typically free of platform-specific code (e.g. `findViewById` which is exclusive to Android), you can easily port it to another platform. It's just a matter of changing the syntax to the language of the new platform. The view and controller are a different story though, as they have virtually all of the platform-specific code, but they're not the essence of your app, so they're pretty cheap to rebuild for a new platform.
+
+Because of this, an easy test to see if your app uses the MVC pattern is the "strip-down" test: how easily can you strip your code down into the logic behind the fundamental functionality of your app? 
+
+For example, take these two files:
 
 ##Foo.java
 ```java
@@ -27,7 +31,9 @@ public class BarActivity extends AppCompatActivity {
 }
 ```
 
-These two files make up a simple app with a text view and a button that, when clicked, changes the text of the text view to "Foo". Here, `Foo` would be the model, `BarActivity` would be the controller, and `activity_bar` (not shown) would be the view. Now, if you wanted to port this to iOS, here would be the result:
+These two files make up a simple app with a text view and a button that, when clicked, changes the text of the text view to "Foo". Here, `Foo` would be the model, `BarActivity` would be the controller, and `activity_bar` (not shown) would be the view. To strip it down, all you need to do is remove everything except the `Foo` class. 
+
+Now, if you wanted to port this to iOS, here would be the result:
 
 ##Foo.swift
 ```swift
