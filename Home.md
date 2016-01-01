@@ -19,7 +19,13 @@ The MVC pattern says that the Model and View can't interact with each other, so 
 Android is not an exact implementation of the MVC pattern--nothing is, really. There are slight differences, but that's a complicated topic for a later time. Nevertheless, Android does exhibit the basic concept of the MVC pattern. This app demonstrates a simple implementation of it.
 
 # Overview
-The demo app project has a bunch of files in it, but we only really care about four of them. These are the **CalculateActivity.java**, **Color.java**, **ColorCalculator.java**, and **activity_calculate.xml** files. (The first three can be found at **ExampleApp/src/main/java/com/jpsappclub/exampleapp/**, while the last one can be found at **ExampleApp/app/src/main/res/layout/**.) Let's take a look at a stripped-down version of them first.
+The demo app project has a bunch of files in it, but we only really care about four of them:
+- **CalculateActivity.java** (found at **ExampleApp/src/main/java/com/jpsappclub/exampleapp/**)
+- **Color.java** (same place)
+- **ColorCalculator.java** (same place)
+- **activity_calculate.xml** (found at **ExampleApp/app/src/main/res/layout/**)
+
+Let's take a look at a stripped-down version of them first.
 ### CalculateActivity
 
 ```java
