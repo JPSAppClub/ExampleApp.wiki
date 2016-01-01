@@ -9,7 +9,7 @@ There are four pages in this wiki, covering the fundamentals of app development:
 
 Start below; if you have any questions, comments, or suggestions, feel free to contact us at jpsappclub@gmail.com!
 # Introduction to the MVC Pattern
-The traditional, tried and tested design pattern used in app development is the Model-View-Controller pattern. Simply put, it consists of three parts: the Model, which represents data, and where heavy-lifting logic takes place; the View, which is what the user sees and provides a visual representation of the Model; and the Controller, which is the glue between the two. 
+The traditional, tried and tested design pattern used in app development is the Model-View-Controller pattern. Simply put, it consists of three parts: the Model, which is where heavy-lifting logic takes place and can be considered the "core" of the app; the View, which is what the user sees and provides a visual representation of the Model; and the Controller, which is the glue between the two. 
 
 The MVC pattern says that the Model and View can only interact with the Controller, and not with each other, so the Controller acts as a go-between. Because of this, the Controller can change what the View displays, by changing the state of the Model. The Controller is also responsible for processing the user interaction with the View, and passing that input onto the Model, if necessary.
 
