@@ -29,7 +29,11 @@ The demo app project has a bunch of files in it, but we only really care about f
         }
     }
 
-This is the sole controller of this app (called an `Activity` in Android, but note that the structure of Android is not quite an exact implementation of the MVC model--however, this is a complicated topic for a later time), and it controls a view (the view, rather, as this app only has one). You can also see that it uses a `Color` object, and calls a method of the `ColorCalculator` class. These two files make up the Model of the Model-View-Controller model, see those sections for more detail. For an explanation of the full code of `CalculateActivity`, and how it controls the view and responds to user interaction/input, see the *Controlling the View and Handling User Input* page.
+This is the sole controller of this app (called an `Activity` in Android, but note that the structure of Android is not quite an exact implementation of the MVC model--however, this is a complicated topic for a later time), and it controls a view (the view, rather, as this app only has one). You can also see that it uses a `Color` object, and calls a method of the `ColorCalculator` class. These two files make up the Model of the Model-View-Controller model (see those sections for more detail). 
+
+When you add colors, you need to show the user the result--that is, display it on the view. The controller serves as a go-between for the model, where the logic of the color addition happens, and the view, which must display the result.
+
+For an explanation of the full code of `CalculateActivity`, and how it controls the view and responds to user interaction/input, see the *Controlling the View and Handling User Input* page.
 
 ### activity_calculate
 ![XML code not shown](http://i.imgur.com/5OEgKww.png?1)
