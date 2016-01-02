@@ -12,9 +12,9 @@ Start below; if you have any questions, comments, or suggestions, feel free to c
 The traditional, tried and tested design pattern used in app development is the Model-View-Controller pattern. It's a certain way to construct your app, and it's pretty popular because it's an elegant and organized structure that helps makes your code more reusable. It consists of three parts: 
 - the Model: the "core" of the app, where most logic/computing takes place
 - the View: what the user sees, a visual representation of the Model
-- the Controller: the glue between the two. 
+- the Controller: the glue between the two
 
-The MVC pattern says that the Model and View can't interact with each other, so the Controller acts as a go-between. Because of this, the Controller can change what the View displays, by changing the state of the Model. The Controller is also responsible for handling (responding to) the user input (when the user interactions with the View), and passing that input onto the Model, if necessary.
+The MVC pattern says that the Model and View can't interact with each other, so the Controller acts as a go-between, helping to pass information between the two. The Controller can change what the View displays, as well as change the state of the Model. It's also responsible for handling (responding to) the user input (when the user interactions with the View), and passing that input onto the Model, if necessary.
 
 Android is not an exact implementation of the MVC pattern--nothing is, really. There are slight differences, but that's a complicated topic for a later time. Nevertheless, Android does exhibit the basic concept of the MVC pattern. This app demonstrates a simple implementation of it.
 
