@@ -1,3 +1,5 @@
+[REVISE LATER]
+
 A major reason why the MVC model is so popular is because it makes your code easily reusable and portable (being able to convert your project to another platform, e.g. Android to iOS). By keeping the core of your app--the app-specific logic, like the color addition--in the model, which is typically free of platform-specific code (e.g. `findViewById` which is exclusive to Android), you can easily port it to another platform. It's just a matter of changing the syntax to the language of the new platform. The view and controller are a different story though, as they have virtually all of the platform-specific code, but they're not the essence of your app, so they're pretty cheap to rebuild for a new platform.
 
 Because of this, an easy test to see if your app uses the MVC pattern is the "strip-down" test: how easily can you strip your code down into the logic behind the fundamental functionality of your app? 
