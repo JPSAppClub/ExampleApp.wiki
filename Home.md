@@ -4,7 +4,7 @@ Consider this to be a reference material--a textbook on Android app development 
 There are four pages in this wiki, covering the fundamentals of app development: 
 - *Home*: the Model-View-Controller (MVC) design pattern and overview of the app
 - *Creating the User Interface*: looking at **activity_calculate.xml**
-- *Controlling the View and Handling User Input:* looks at **CalculateActivity.java**
+- *Controlling the View and Handling User Input:* looking at **CalculateActivity.java**
 - Extra: discussing the advantages of the MVC more in-depth
 
 Start below; if you have any questions, comments, or suggestions, feel free to contact us at jpsappclub@gmail.com!
