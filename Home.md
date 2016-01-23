@@ -1,11 +1,10 @@
 Welcome to the wiki for the JPS App Club "color calculator" demo app, which you can see in action [here](https://www.youtube.com/watch?v=uGAr68fsDmw)!
 
 Consider this to be a reference material--a textbook on Android app development basics, if you would.
-There are four pages in this wiki, covering the fundamentals of app development: 
+There are three pages in this wiki, covering the fundamentals of app development: 
 - *Home*: the Model-View-Controller (MVC) design pattern and overview of the app
 - *Creating the User Interface*: looking at **activity_calculate.xml**
 - *Controlling the View and Handling User Input:* looking at **CalculateActivity.java**
-- Extra: discussing the advantages of the MVC more in-depth
 
 Start below; if you have any questions, comments, or suggestions, feel free to contact us at jpsappclub@gmail.com!
 # Introduction to the MVC Pattern
