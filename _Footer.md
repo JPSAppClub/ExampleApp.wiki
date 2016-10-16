@@ -1,1 +1,1 @@
-Any questions, comments, or suggestions? Contact us at cyberhawksjps@gmail.com or jpsappclub@gmail.com!
+Any questions, comments, or suggestions? Contact us at cyberhawksjps@gmail.com!
