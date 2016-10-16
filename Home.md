@@ -6,7 +6,6 @@ There are three pages in this wiki, covering the fundamentals of app development
 - *Creating the User Interface*: looking at **activity_calculate.xml**
 - *Controlling the View and Handling User Input:* looking at **CalculateActivity.java**
 
-Start below; if you have any questions, comments, or suggestions, feel free to contact us at jpsappclub@gmail.com!
 # Introduction to the MVC Pattern
 The traditional, tried and tested design pattern used in app development is the Model-View-Controller pattern. It's a certain way to construct your app, and it's pretty popular because it's an elegant and organized structure that helps makes your code more reusable. It consists of three parts: 
 - the Model: the "core" of the app, where most logic/computing takes place
