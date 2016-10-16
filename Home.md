@@ -18,10 +18,10 @@ Android is not an exact implementation of the MVC pattern--nothing is, really. T
 
 # Overview
 The demo app project has a bunch of files in it, but we only really care about four of them:
-- **CalculateActivity.java** (found at **ExampleApp/app/src/main/java/com/jpsappclub/exampleapp/**)
-- **Color.java** (same place)
-- **ColorCalculator.java** (same place)
-- **activity_calculate.xml** (found at **ExampleApp/app/src/main/res/layout/**)
+- **CalculateActivity.java**
+- **Color.java**
+- **ColorCalculator.java**
+- **activity_calculate.xml**
 
 Let's take a look at a stripped-down version of them first.
 ### CalculateActivity
